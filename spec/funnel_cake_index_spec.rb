@@ -3,7 +3,7 @@
 RSpec.describe FunnelCakeIndex do
   let(:indexer) do
     indexer = Traject::Indexer::NokogiriIndexer.new
-    indexer.load_config_file(File.join(File.dirname(__FILE__), "..", "lib", "funnel_cake_index", "indexer_config.rb"))
+    indexer.load_config_file(File.expand_path("../lib/funnel_cake_index/indexer_config.rb", __dir__))
     indexer
   end
 
